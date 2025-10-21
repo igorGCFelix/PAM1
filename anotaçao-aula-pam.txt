@@ -1,0 +1,8 @@
+*CMD*
+c: (entra no c:)
+cd aulaPAM2MTEC (entra na pasta aulaPAM2MTEC)
+npx create-expo-app appMostrar (cria um projeto appMostrar)
+cd appMostrar (entra na pasta appMostrar)
+code . (entra no visual studio code)
+npm start (entra no preview do android studio)
+pressione a tecla "a" (confirma e entra no android studio)
